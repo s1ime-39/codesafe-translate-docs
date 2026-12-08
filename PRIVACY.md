@@ -23,7 +23,7 @@ CodeSafe Translate（以下「本拡張機能」）の運営者は、利用者�
 送信するデータはページの翻訳にのみ使用し、広告・分析・販売・その他の目的には使用しません。
 
 ## お問い合わせ
-このリポジトリの Issues からご連絡ください。
+メール（support@s1ime.com）、またはこのリポジトリの Issues からご連絡ください。
 
 ---
 
@@ -50,4 +50,4 @@ Data sent to these services is handled under their own terms and privacy policie
 Data is sent only to translate the page. It is not used for advertising, analytics, sale or any other purpose.
 
 ## Contact
-Please contact us through this repository's Issues.
+Email support@s1ime.com, or open an issue in this repository.

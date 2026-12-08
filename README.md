@@ -23,7 +23,7 @@
 運営者のサーバーはなく、データは収集しません。API キーはお使いのブラウザ内にだけ保存されます。ページの本文は、翻訳を実行したときに、選んだ翻訳 API にだけ送られます。詳しくは [プライバシーポリシー](PRIVACY.md) をご覧ください。
 
 ## お問い合わせ
-このリポジトリの Issues からご連絡ください。
+メール（support@s1ime.com）、またはこのリポジトリの Issues からご連絡ください。
 
 ---
 
@@ -50,4 +50,4 @@ A Chrome extension that translates pages without breaking code. Bring your own D
 There is no server and no data collection. Your API key stays in your browser. Page text is sent only to the translation API you chose, only when you translate. See the [Privacy Policy](PRIVACY.md).
 
 ## Contact
-Please use this repository's Issues.
+Email support@s1ime.com, or open an issue in this repository.

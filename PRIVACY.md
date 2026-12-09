@@ -22,6 +22,9 @@ CodeSafe Translate（以下「本拡張機能」）の運営者は、利用者�
 ## 個人情報を含むページの翻訳について
 翻訳すると、ページの本文がそのまま翻訳APIに送られます。メールやチャットなど個人情報を含むページを翻訳するかどうかは、利用者ご自身で判断してください。特に DeepL の無料版（DeepL API Free）の規約では、個人情報を含む文章を送らないこととされています。Google Cloud Translation は、送られた文章を学習に使わないと公表しています。各サービスの最新の規約をご確認ください。
 
+## Gmail のメールの翻訳
+Gmail（mail.google.com）で「このページを翻訳」を実行したときは、開いているメールの本文だけを送信します。受信トレイの一覧、件名、署名、作成中・返信中の文章は送信しません。メール本文に書かれたメールアドレス・URL・電話番号などは、「user1@example.com」のような架空の値に置き換えて送り、元の文字は送りません（選択したところを翻訳する場合も同じです。人名など、文字の形から見分けられないものは元の文字のまま送られます）。Gmail では、後から追加された内容を自動で翻訳することはなく、別のメールを開いたときも、もう一度実行するまで送信しません。DeepL を使う場合は、最初に一度だけ画面に注意を表示します。
+
 ## 利用目的の限定
 送信するデータはページの翻訳にのみ使用し、広告・分析・販売・その他の目的には使用しません。
 
@@ -51,6 +54,9 @@ Data sent to these services is handled under their own terms and privacy policie
 
 ## Translating pages that contain personal information
 When you translate, the text of the page is sent to the translation API as it is. Please decide for yourself whether to translate pages that contain personal information, such as email or chat. In particular, the terms of the free DeepL API (DeepL API Free) say that text containing personal data should not be sent. Google states that Cloud Translation does not use the text you send to train its models. Please check the current terms of each service.
+
+## Translating email in Gmail
+When you run "Translate this page" in Gmail (mail.google.com), only the body of the email you have open is sent. The inbox list, subject lines, signatures, and messages you are writing or replying to are not sent. Email addresses, URLs, phone numbers, and similar strings in the email body are replaced with made-up values such as "user1@example.com" before sending, and the original strings are not sent (the same applies when you translate a selection; names and other text that cannot be recognized by their form may be sent as they are). In Gmail, content added later is never translated automatically, and nothing is sent when you open another email until you run the translation again. If you use DeepL, a notice is shown once on the screen the first time.
 
 ## Limited use
 Data is sent only to translate the page. It is not used for advertising, analytics, sale or any other purpose.

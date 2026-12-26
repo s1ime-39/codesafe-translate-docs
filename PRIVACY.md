@@ -1,6 +1,6 @@
 # CodeSafe Translate プライバシーポリシー
 
-最終更新: 2026-12-24
+最終更新: 2026-12-25
 
 （English follows below.）
 
@@ -12,7 +12,7 @@ CodeSafe Translate（以下「本拡張機能」）の運営者は、利用者�
 - これらはブラウザの拡張機能用ストレージ（chrome.storage.local）にのみ保存され、本拡張機能を削除すると消去されます
 
 ## 第三者への送信
-利用者が「このページを翻訳」を実行したとき（「追加された内容も自動で翻訳する」をONにしている場合は、その後ページに追加された部分も）、または文字を選んで右クリックメニューの「選択したところを翻訳」かポップアップの「選択したところだけ翻訳」を実行したとき（選んだ部分を含む段落などのまとまりだけ）に限り、表示中のページの本文テキストと、利用者が設定したAPIキーを、利用者が選択した翻訳APIにのみ送信します。ページ内の入力欄や編集中の文章の中身、非表示の部分、ページのスクリプトなどのコード（インラインコードとして表示されている文字を除く）は送信しません。ページが「翻訳しない」と指定している部分（translate="no" や notranslate）は、訳文を自然にするため文字を送りますが、メールアドレス・URL・電話番号などの個人情報らしい文字は送らず、「user1@example.com」のような架空の値に置き換えて送ります。ただし、ユーザー名や人名など、文字の形から個人情報と見分けられないものは、元の文字のまま送られることがあります。
+利用者が「このページを翻訳」を実行したとき（「追加された内容も自動で翻訳する」をONにしている場合は、その後ページに追加された部分も）、または文字を選んで右クリックメニューの「選択したところを翻訳」かポップアップの「選択したところだけ翻訳」を実行したとき（選んだ部分を含む文だけ。文の区切りがはっきりしないときは、続く文や、その部分を含む段落などのまとまりも含みます）に限り、表示中のページの本文テキストと、利用者が設定したAPIキーを、利用者が選択した翻訳APIにのみ送信します。ページ内の入力欄や編集中の文章の中身、非表示の部分、ページのスクリプトなどのコード（インラインコードとして表示されている文字を除く）は送信しません。ページが「翻訳しない」と指定している部分（translate="no" や notranslate）は、訳文を自然にするため文字を送りますが、メールアドレス・URL・電話番号などの個人情報らしい文字は送らず、「user1@example.com」のような架空の値に置き換えて送ります。ただし、ユーザー名や人名など、文字の形から個人情報と見分けられないものは、元の文字のまま送られることがあります。
 
 - DeepL API（api.deepl.com / api-free.deepl.com）
 - Google Cloud Translation API（translation.googleapis.com）
@@ -35,7 +35,7 @@ Gmail（mail.google.com）で「このページを翻訳」を実行したとき
 
 # CodeSafe Translate Privacy Policy
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 
 ## Information we collect
 The developer of CodeSafe Translate ("the extension") does not collect any information about you. The developer runs no server.
@@ -45,7 +45,7 @@ The developer of CodeSafe Translate ("the extension") does not collect any infor
 - These are stored only in the browser's extension storage (chrome.storage.local) and are removed when you uninstall the extension.
 
 ## Data sent to third parties
-Only when you click "Translate this page" (and, if you turn on automatic translation of added content, for content added to the page afterwards), or when you select text and use "Translate selection" from the right-click menu or the popup (only the paragraphs and similar blocks that contain your selection), the extension sends the visible text of the page and your API key to the translation API you selected, and nowhere else. It does not send the contents of form fields or text being edited, hidden parts of the page, or code such as page scripts (except text shown as inline code). For parts the page marks as "do not translate" (translate="no" or notranslate), the text is sent so that the translation reads naturally, but text that looks like personal information, such as email addresses, URLs and phone numbers, is replaced with dummy values such as "user1@example.com" before sending. Names and usernames that cannot be recognized by their format may be sent as they are.
+Only when you click "Translate this page" (and, if you turn on automatic translation of added content, for content added to the page afterwards), or when you select text and use "Translate selection" from the right-click menu or the popup (only the sentences that contain your selection; when sentence boundaries are unclear, the following sentences or the paragraph or similar block containing your selection may also be included), the extension sends the visible text of the page and your API key to the translation API you selected, and nowhere else. It does not send the contents of form fields or text being edited, hidden parts of the page, or code such as page scripts (except text shown as inline code). For parts the page marks as "do not translate" (translate="no" or notranslate), the text is sent so that the translation reads naturally, but text that looks like personal information, such as email addresses, URLs and phone numbers, is replaced with dummy values such as "user1@example.com" before sending. Names and usernames that cannot be recognized by their format may be sent as they are.
 
 - DeepL API (api.deepl.com / api-free.deepl.com)
 - Google Cloud Translation API (translation.googleapis.com)
